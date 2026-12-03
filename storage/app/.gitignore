@@ -1,0 +1,5 @@
+*
+!public/
+!c45/
+!c45/*.xlsx
+!.gitignore
